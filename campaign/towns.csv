@@ -1,0 +1,153 @@
+id,town,province,dukedom_or_land,held_by,state,port,column,row
+1,Lyonesse,Coast of Lyonesse,Lyonesse,Lyonesse,held,yes,640,288
+2,Barfleur,Coast of Lyonesse,Lyonesse,Lyonesse,held,,708,264
+3,D'Ason,Coast of Lyonesse,Lyonesse,Lyonesse,held,,677,233
+4,Merton,Coast of Lyonesse,Lyonesse,Wulfrik,held,yes,670,353
+5,Sigmarsheim,Southern Lyonesse,Lyonesse,Repanse,held,,765,398
+6,Ora Lamae,Southern Lyonesse,Lyonesse,Repanse,held,,721,391
+7,L'Anguille,Coast of L'Anguille,L'Anguille,L'Anguille,held,yes,802,258
+8,Grasgar Castle,Fields of Grasgar,L'Anguille,L'Anguille,held,,780,297
+9,Erguy,Coast of L'Anguille,L'Anguille,Wulfrik,held,yes,727,222
+10,Serrac,Coast of L'Anguille,L'Anguille,L'Anguille,held,,760,262
+12,Couronne,Vale of the Sannez,Couronne,Couronne,held,yes,858,275
+13,Château de Brilloinne,Vale of the Sannez,Couronne,Couronne,held,,872,229
+14,Château Blois,Marches of Couronne,Couronne,Couronne,held,,922,276
+15,Château Mont Villaunes,Northern Shore,Couronne,Wulfrik,held,,888,173
+16,Hendaye,Northern Shore,Couronne,Wulfrik,held,yes,824,204
+17,Tancred Castle,Marches of Couronne,Couronne,Marches of Couronne,held,,1047,278
+18,Chantillon,Marches of Couronne,Couronne,Marches of Couronne,held,yes,919,221
+19,Castle Artois,Heart of Arden,Artois,Artois,held,,806,321
+20,Uesin,Heart of Arden,Artois,Sir Madregang of Uesin,held,,841,351
+21,Larret,Eaves of Arden,Artois,Artois,held,,780,358
+22,Brandywyne,Eaves of Arden,Artois,Artois,held,,757,348
+23,Mousillon,The Cursed Marsh,Mousillon,Mousillon,held,yes,827,480
+24,Rachard,The Cursed Marsh,Mousillon,Ganelon,held,,801,452
+25,Martel,The Cursed Marsh,Mousillon,Mousillon,held,yes,740,440
+26,Yremy,Vale of the Grismerie,Mousillon,Mousillon,held,,881,436
+27,Grenouille Gate,Vale of the Grismerie,Mousillon,Couronne,held,yes,842,453
+28,Gisoreux,Gisoreux Gap,Gisoreux,Gisoreux,held,yes,948,407
+29,Castle Desfleuve,Gisoreux Gap,Gisoreux,Gisoreux,held,,1004,382
+30,Oisillon,Vale of Oisillon,Gisoreux,Gisoreux,held,,907,379
+31,Montfort,Axe Bite Pass,Montfort,Montfort,held,,1068,494
+32,Vingtienne,Axe Bite Pass,Montfort,Grom,held,,1055,524
+33,Poussenc,Foothills of Montfort,Montfort,Montfort,held,,1035,464
+34,Tharravil,Foothills of Montfort,Montfort,Montfort,held,,1007,434
+35,Bastonne,Plains of Bastonne,Bastonne,Bastonne,held,,946,476
+36,Soude,Plains of Bastonne,Bastonne,Bastonne,held,,986,440
+37,Wainfleet,Plains of Bastonne,Bastonne,Bastonne,held,,893,476
+38,Castle Sangasse,Plains of Bastonne,Bastonne,Grom,held,,981,483
+39,The Humble Chapel,Northern Châlons,Bastonne,Bastonne,held,,879,506
+40,Bergerac,Northern Châlons,Bastonne,,ruin,,928,523
+41,Sinelle,Northern Châlons,Bastonne,Bastonne,held,,959,521
+42,Parravon,Grey Lady Pass,Parravon,Parravon,held,,1136,560
+43,Montlac,Vale of Montlac,Parravon,Parravon,held,,1099,594
+44,Grunere,Grey Lady Pass,Parravon,Parravon,held,,1165,547
+45,Sanglac Castle,Grey Lady Pass,Parravon,,ruin,,1179,528
+46,Quenelles,Vale of Quenelles,Quenelles,Quenelles,held,yes,1074,740
+47,Cixous,Vale of Quenelles,Quenelles,Quenelles,held,,1039,735
+48,Perraches,Vale of Quenelles,Quenelles,Quenelles,held,,1063,705
+49,Dinan,Vale of Quenelles,Quenelles,,ruin,,1101,721
+50,Brusse,County of Cuileux,Quenelles,Quenelles,held,yes,1002,721
+51,Laguiller,County of Cuileux,Quenelles,Quenelles,held,,947,714
+52,Cuileux,County of Cuileux,Quenelles,Quenelles,held,,951,631
+53,Aquitaine,Heart of Aquitaine,Aquitaine,Aquitaine,held,,908,629
+54,Château d'Épée,Heart of Aquitaine,Aquitaine,Aquitaine,held,,899,593
+55,Derrevin Libre,Heart of Aquitaine,Aquitaine,Derrevin Libre,held,,923,556
+56,Fluvia,Western Counties,Aquitaine,Aquitaine,held,,876,554
+57,Château du Maisne,Western Counties,Aquitaine,Aquitaine,held,,836,624
+58,Desroches,Western Counties,Aquitaine,Aquitaine,held,,836,583
+59,Gien,The Lost Fief,Aquitaine,Aquitaine,held,,974,583
+60,Crac de Sang,The Lost Fief,Aquitaine,,ruin,,995,557
+61,Bordeleaux,Coast of Bordeleaux,Bordeleaux,Bordeleaux,held,yes,830,548
+62,Turris Vigilans,Coast of Bordeleaux,Bordeleaux,Ganelon,held,,771,493
+63,Saint-Émeril,Coast of Bordeleaux,Bordeleaux,Bordeleaux,held,,809,511
+64,Brionne,Mouth of the Brienne,Brionne,Brionne,held,yes,811,676
+65,Muret,Upper Brienne,Brionne,Brionne,held,yes,906,707
+66,Castle Gransette,Mouth of the Brienne,Brionne,Brionne,held,,841,665
+67,Carcassonne,Vale of the Songez,Carcassonne,Carcassonne,held,,913,739
+68,Saint-Jacques,Vale of the Songez,Carcassonne,Carcassonne,held,,936,755
+69,Château Kharmourt,Vale of the Songez,Carcassonne,Carcassonne,held,,968,747
+70,Sibourne,The Silver Shore,Carcassonne,Carcassonne,held,yes,844,705
+71,Ferignac,The Silver Shore,Carcassonne,Red Cloud goblins,held,yes,887,703
+72,Castille d'Argent,Cliffs of Argelaise,Carcassonne,Red Cloud goblins,held,,768,732
+73,Dragon Falls,Gate of the Irrana,Carcassonne,Carcassonne,held,,927,786
+74,Château Lovarre,Gate of the Irrana,Carcassonne,Red Cloud goblins,held,,990,806
+75,Summersfall Fort,Marches of Glanborielle,Carcassonne,,ruin,,1052,771
+76,Gaudaron Keep,Marches of Glanborielle,Carcassonne,Carcassonne,held,,1096,813
+77,Breganalle,Marches of Glanborielle,Carcassonne,,ruin,,1046,814
+78,Salignac-la-Rouge,Marches of Glanborielle,Carcassonne,,ruin,,1140,822
+79,Gragabad's Hold,Massif Orcal,,Grom,held,,1030,540
+80,Viefin,Massif Orcal,,Montfort,held,,1037,523
+81,Orquemont,Massif Orcal,,Grom,held,,1035,564
+82,Blackstone Post,Northern Grey Mountains,,Kemmler,held,,1131,439
+83,Grung Zint,Foothills of Montfort,Montfort,Skullsmasherz,held,,1027,432
+84,Karak Ziflin,Northern Grey Mountains,,Holds of the Grey Mountains,held,,1113,464
+85,Karak Azgaraz,Karak Azgaraz,,Holds of the Grey Mountains,held,,1203,540
+87,Gristle Valley,Southern Grey Mountains,,Golgfag,held,,1319,765
+88,Helmgart,Gates of the Reikland,,Reikland,held,,1152,488
+89,Ubersreik,Gates of the Reikland,,Reikland,held,,1218,515
+92,Karak Kaferkammaz,The Vaults,,Holds of the Vaults,held,,1254,854
+94,Karak Bhufdar,The Vaults,,Holds of the Vaults,held,,1203,873
+96,Karak Eksfilaz,The Vaults,,Holds of the Vaults,held,,1118,861
+97,Krinal,The Vaults,,,ruin,,1166,889
+98,Tor Martel,Tor Martel,,High Elves,held,yes,740,469
+99,The Silent Isle,The Silent Isle,,,ruin,yes,789,556
+100,Tor Soleil,Tor Soleil,,High Elves,held,yes,664,227
+101,Tor Bidouze,Tor Bidouze,,High Elves,held,,812,606
+102,Halls of Anaereth,Anmyr,,Anmyr,held,,1129,663
+103,Tal Rond,Anmyr,,,ruin,,1123,598
+104,Glade of Eternal Moonlight,Anmyr,,Tirsyth,held,,1157,615
+105,Feast Halls of the Wardancers,Fyr Darric,,Fyr Darric,held,,1167,632
+106,Waterfall Palace,Argwylon,,Durthu,held,,1216,624
+107,Tal Esth,Argwylon,,Arranoc,held,,1234,615
+108,Threllock,Fyr Darric,,Fyr Darric,held,,1212,659
+109,Crag Halls of Findol,Wydrioth,,Wydrioth,held,,1236,690
+110,Tal Jul-Finel,Wydrioth,,Sisters of Twilight,held,,1258,697
+111,Vaul's Anvil,Torgovann,,Torgovann,held,,1146,706
+112,The Cromlech of Cadai,Torgovann,,Torgovann,held,,1144,755
+113,Glade of Eternal Midnight,Torgovann,,Modryn,held,,1119,765
+114,The Oak of Ages,Talsyn,,Orion,held,,1181,745
+115,King's Glade,Talsyn,,Orion,held,,1214,767
+116,Tal Eth Ayr,Talsyn,,Orion,held,,1198,762
+117,Halls of Equos,Cavaroc,,Cavaroc,held,,1177,787
+118,Tal Amere,Cavaroc,,Atylwyth,held,,1221,797
+119,Tyr Vanna,Cythral,,Drycha,held,,1262,797
+602,Reflection of Halls of Anaereth,Reflection of Anmyr,,The Masque,held,,1543,663
+603,Reflection of Tal Rond,Reflection of Anmyr,,The Masque,held,,1549,598
+604,Reflection of Glade of Eternal Moonlight,Reflection of Anmyr,,The Masque,held,,1515,615
+605,Reflection of Feast Halls of the Wardancers,Reflection of Anmyr,,The Masque,held,,1505,632
+606,Reflection of Waterfall Palace,Reflection of Argwylon,,The Masque,held,,1456,624
+607,Reflection of Tal Esth,Reflection of Argwylon,,The Masque,held,,1438,615
+608,Reflection of Threllock,Reflection of Argwylon,,The Masque,held,,1460,659
+609,Reflection of Crag Halls of Findol,Reflection of Wydrioth,,Dechala,held,,1436,690
+610,Reflection of Tal Jul-Finel,Reflection of Wydrioth,,Dechala,held,,1414,697
+611,Reflection of Vaul's Anvil,Reflection of Torgovann,,Dechala,held,,1526,706
+612,Reflection of The Cromlech of Cadai,Reflection of Torgovann,,Dechala,held,,1528,755
+613,Reflection of Glade of Eternal Midnight,Reflection of Torgovann,,Dechala,held,,1553,765
+614,Reflection of The Oak of Ages,Reflection of Talsyn,,N'Kari,held,,1491,745
+615,Reflection of King's Glade,Reflection of Talsyn,,N'Kari,held,,1458,767
+616,Reflection of Tal Eth Ayr,Reflection of Talsyn,,N'Kari,held,,1474,762
+617,Reflection of Halls of Equos,Reflection of Cavaroc,,N'Kari,held,,1495,787
+618,Reflection of Tal Amere,Reflection of Cavaroc,,N'Kari,held,,1451,797
+619,Reflection of Tyr Vanna,Reflection of Cavaroc,,N'Kari,held,,1410,797
+137,Chambourt,Massif Orcal,,Aquitaine,held,,1011,525
+120,Beauvoisel,Gisoreux Gap,Gisoreux,Gisoreux,held,,957,369
+121,Compeigne,Vale of Oisillon,Gisoreux,Gisoreux,held,,911,347
+122,Harran,Vale of Oisillon,Gisoreux,Gisoreux,held,,941,306
+123,Malegarde,Vale of Oisillon,Gisoreux,,ruin,,873,399
+124,Raisol,Coast of Bordeleaux,Bordeleaux,Bordeleaux,held,,846,504
+125,Château Frontière,Mouth of the Brienne,Brionne,Brionne,held,,804,629
+126,Azincelle,Upper Brienne,Brionne,Brionne,held,,929,673
+127,Bouvinel,Fields of Grasgar,L'Anguille,L'Anguille,held,,745,303
+128,Étapelle,Fields of Grasgar,L'Anguille,L'Anguille,held,,813,289
+129,Noirétang,Heart of Arden,Artois,,ruin,,847,391
+130,Vézelac,Eaves of Arden,Artois,Artois,held,,753,377
+131,Tour d'Alsace,Vale of the Grismerie,Mousillon,Mousillon,held,,821,403
+132,Aix Fronnard,The Silver Shore,Carcassonne,,ruin,,843,773
+133,Busreq,Vale of Montlac,Parravon,Parravon,held,,1068,608
+134,Alembençon,Marches of Couronne,Couronne,,ruin,,996,254
+135,Castle Brenache,County of Cuileux,Quenelles,Quenelles,held,,1002,647
+136,Argelaise,Cliffs of Argelaise,Carcassonne,Carcassonne,held,,732,683
+138,Fort Bergbres,Gisoreux Gap,Gisoreux,Gisoreux,held,,978,413
+139,Christofains,Foothills of Montfort,Montfort,Montfort,held,,1062,446
+140,Chamburg,The Silver Shore,Carcassonne,,ruin,,816,739

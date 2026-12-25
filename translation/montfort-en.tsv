@@ -1,0 +1,190 @@
+incidents_localised_title_tlr_montfort_opening	The wrong side of the wall
+incidents_localised_description_tlr_montfort_opening	My fathers built this gate against the Empire, and every stone of it looks east. This spring the Orcs are behind it. I have one army, and two towns have sent for me.
+incidents_localised_title_tlr_montfort_viefin_siege	Grom is at Viefin
+incidents_localised_description_tlr_montfort_viefin_siege	Grom the Paunch has sat down in front of our walls, my lord. He is eating our cattle where we can watch him do it. The walls are good, but he looks at them the way he looks at the cattle.\n\nIf nobody comes, Viefin falls at the end of turn 4.
+incidents_localised_title_tlr_montfort_viefin_saved	Viefin stands
+incidents_localised_description_tlr_montfort_viefin_saved	We opened the gate and nobody cheered, my lord. They all went out to see what was left of the farms. They will thank you tomorrow, when they have finished counting.\n\nTwo companies from Viefin join your army.
+incidents_localised_title_tlr_montfort_viefin_lost	Viefin has fallen
+incidents_localised_description_tlr_montfort_viefin_lost	The great walls of Viefin are still standing, and there are Orcs on top of them. The bells stopped at noon, and nobody has come out since. We will have to break what our grandfathers built.\n\nViefin can be taken back.
+incidents_localised_title_tlr_montfort_vingtiennes_back	The quay of Vingtiennes
+incidents_localised_description_tlr_montfort_vingtiennes_back	They burned my barge to cook on, my lord. They burned all of them, one a night, and sang. Give me some timber and a week, and there will be flour on this river again.
+incidents_localised_title_tlr_montfort_objective_1_done	Four banners
+incidents_localised_description_tlr_montfort_objective_1_done	Three riders came in tonight, one from each town, and all they brought was the grain count. My father had evenings like this and never spoke of them. In these hills you do not say such things aloud.\n\nThe fortress gains 1 growth point. Raising Poussenc or Viefin to level 2 also costs one.
+incidents_localised_title_tlr_montfort_dwarf_call	The Dwarfs ask once
+incidents_localised_description_tlr_montfort_dwarf_call	Your people do not like us, manling, and we have it in writing. But Kemmler took Blackstone Post from us, and now he has broken the stone door on our northern road. Come or stay at home: we will write that down as well. There were more of us yesterday.\n\nIf nobody comes, Karak Ziflin falls at the end of turn 10, and Kemmler's road to Montfort is open. If you go north, Grom has time to gather his Orcs.
+incidents_localised_title_tlr_montfort_ziflin_saved	A name beside the door
+incidents_localised_description_tlr_montfort_ziflin_saved	We have cut your name in the stone beside the broken door, with eleven others, and you are the only one who is not a Dwarf. Our road to your town is called the Road to the Haughty. We are not changing that.\n\nThe northern road is open, all the way to Blackstone Post. Kemmler cannot march again for 5 turns.
+incidents_localised_title_tlr_montfort_dead_raised	He is raising our dead
+incidents_localised_description_tlr_montfort_dead_raised	I lay still until dark, my lord. He walked among us with a lamp and spoke to them one by one, and they got up. My brother got up. He went by me without looking down.\n\nKemmler raises the fallen. Every battle he wins gives him more dead to raise.
+incidents_localised_title_tlr_montfort_ziflin_lost	The hold is silent
+incidents_localised_description_tlr_montfort_ziflin_lost	We could always hear their hammers from our post, my lord. They stopped before dawn. By noon they had started again, all of them striking together.\n\nKemmler may reach Montfort from turn 13.
+incidents_localised_title_tlr_montfort_objective_2_done	The hills are dark
+incidents_localised_description_tlr_montfort_objective_2_done	No fires last night, my lord, so I put the mule to the cart. We passed what they had been cooking. I kept my hand over my boy's eyes until the bridge, and now he will not stop asking.\n\nThe southern road is open. The fortress gains 1 growth point. Raising Poussenc or Viefin to level 2 also costs one.
+incidents_localised_title_tlr_montfort_objective_3_done	The green light is out
+incidents_localised_description_tlr_montfort_objective_3_done	There used to be a green glow on the clouds, and we walked with our hoods down so as not to look at it. Last night it was gone. My sister was in that tower, my lord, and I hope she is only dead now.\n\nPilgrims are back in the pass. The fortress gains 1 growth point. Raising Poussenc or Viefin to level 2 also costs one.
+incidents_localised_title_tlr_montfort_works_ready	The mason's price
+incidents_localised_description_tlr_montfort_works_ready	I can take the keep up to where your grandfather drew it, my lord. I need every lamp in the duchy, and I need them burning all night on the scaffolds. Everything that lives in the pass will see us, and so will everything that does not.\n\n8,000 gold, 6 turns. An army of the dead will come before the works are finished. If Montfort is taken, the works and the gold are lost. If you start now, it will have 14 units. Every 6 turns you wait, it gains one more, up to 19.
+incidents_localised_title_tlr_montfort_works_begun	Lamps on the scaffolds
+incidents_localised_description_tlr_montfort_works_begun	The whole crag is lit tonight. I walked the wall and saw every face on it, down to the boys who carry the water. If I can see them, so can the dead.\n\nThe works end in 6 turns. Keep an army near the gate.
+incidents_localised_title_tlr_montfort_last_host	They are on the old field
+incidents_localised_description_tlr_montfort_last_host	I came back from the old field, my lord, and I did not stop to count. The dead are standing where Tristan charged with forty knights. They are standing in ranks, as if they were waiting for him to try again.\n\nThey can reach Montfort in 2 turns. Meet them in the field, or behind your walls. If Montfort is taken, the works and the gold are lost.
+incidents_localised_title_tlr_montfort_works_lost	The lamps are out
+incidents_localised_description_tlr_montfort_works_lost	They put out the lamps on the scaffolds, my lord, one after another. I got out with the drawings and four of my men. Take me back inside and I will start again, but do not ask me to tell the new men what happened to the old ones.\n\nMontfort is taken. The works and the gold are lost. Take the town back, then pay for the works again.
+incidents_localised_title_tlr_montfort_childeric_wavering	Childeric is not singing
+incidents_localised_description_tlr_montfort_childeric_wavering	Lord Childeric is well, my lord. He asks how long the duke's wars are going to be. He asks it at every meal, and nobody has heard him sing since the last one.\n\nChilderic is wavering. His next banner will be up to 2 companies.
+incidents_localised_title_tlr_montfort_childeric_loyal	Poussenc drinks to the duke
+incidents_localised_description_tlr_montfort_childeric_loyal	They raised a cup to you at Poussenc last night, my lord. Lord Childeric broke his, and then he broke the table. He says it was a good table, but the toast was better.\n\nChilderic is loyal. His next banner will be up to 3 companies.
+incidents_localised_title_tlr_montfort_childeric_sworn	Childeric kneels
+incidents_localised_description_tlr_montfort_childeric_sworn	Childeric came alone, on foot, and in the rain. He told me that he is afraid before every battle, and that he rides in front so that nobody sees his face. I told him that nobody ever has.\n\nChilderic is sworn. His next banner will be up to 4 companies.
+incidents_localised_title_tlr_montfort_graeme_wavering	Graeme says nothing
+incidents_localised_description_tlr_montfort_graeme_wavering	I gave Lord Graeme your letter, my lord. He read it twice and put it in the fire. He did it gently, but he watched until it was gone.\n\nGraeme is wavering. His next banner will be up to 2 companies.
+incidents_localised_title_tlr_montfort_graeme_loyal	Graeme sits down
+incidents_localised_description_tlr_montfort_graeme_loyal	Lord Graeme read your letter standing up, my lord, next to the door. Then he sat down and asked me to stay for supper. His people tell me that he does not often sit.\n\nGraeme is loyal. His next banner will be up to 3 companies.
+incidents_localised_title_tlr_montfort_graeme_sworn	The older oath
+incidents_localised_description_tlr_montfort_graeme_sworn	I swore an oath at Karak Ziflin before I ever swore one to you, my lord. I have prayed every night that nobody would make me choose. That oath is mine to keep, whatever becomes of the hold, and everything else is yours.\n\nGraeme is sworn. His next banner will be up to 4 companies.
+incidents_localised_title_tlr_montfort_childeric_lost	The horses came home
+incidents_localised_description_tlr_montfort_childeric_lost	We brought the horses back to Poussenc, my lord, those that would be led. Lord Childeric knew every one of them by name. He asked us who had been riding in front.\n\nThe whole banner is lost. Childeric trusts you less.
+incidents_localised_title_tlr_montfort_graeme_lost	Places at the table
+incidents_localised_description_tlr_montfort_graeme_lost	Lord Graeme has had the tables laid at Petitmonte for all of them, my lord, and nobody may clear them. He asked me how each man died. He wrote it down, the way the Dwarfs do.\n\nThe whole banner is lost. Graeme trusts you less.
+incidents_localised_title_tlr_montfort_petitmonte_burned	Petitmonte
+incidents_localised_description_tlr_montfort_petitmonte_burned	There is a chimney left, my lord, and the well. We looked in the well, and then we put the cover back. Lord Graeme wants to tell the families himself.\n\nGraeme trusts you less. Montfort's income falls for 10 turns.
+incidents_localised_title_tlr_montfort_childeric_rides	Childeric is already in the saddle
+incidents_localised_description_tlr_montfort_childeric_rides	Nobody sent for Lord Childeric, my lord. He heard about the lamps and thought there might be a fight, and he has brought everybody who thought so too. He sang all the way here.\n\nChilderic's banner joins your army at no cost to Poussenc.
+incidents_localised_title_tlr_montfort_graeme_rides	Graeme has counted
+incidents_localised_description_tlr_montfort_graeme_rides	I counted the ways out of the pass, my lord. There are two, and the dead are standing in one of them. I thought you would want somebody beside you who knew that and came anyway.\n\nGraeme's banner joins your army.
+incidents_localised_title_tlr_montfort_carts_burned	Next in the queue
+incidents_localised_description_tlr_montfort_carts_burned	We were next at the gate, my lord. They told us to keep the line, so we kept the line. My mules knew better than I did. One of them is still running, I think.\n\nUp to two cart trains are lost every turn while an enemy army stands in the region, unless the gate is on a war footing.
+incidents_localised_title_tlr_montfort_objective_4_done	The gate holds
+incidents_localised_description_tlr_montfort_objective_4_done	The mason came to tell me that it was finished. I was outside with the others, looking among the dead for people we knew. I looked up, and there was a tower where there had always been sky.
+incidents_localised_title_tlr_montfort_ending_screen	The gate holds
+incidents_localised_description_tlr_montfort_ending_screen	In that year the enemy came to Montfort from both sides, and the gate is still there.\n\nThe dead were burned where they lay, for three days. Their names were read aloud when anybody knew them. Some of them had been dead for a hundred years, and somebody still knew.\n\nThe first people through the gate were pilgrims, a dozen of them, on foot. The sentry asked where they were going. They said Couronne. He asked what they had seen on the road, and they said: "Nothing." He made them say it twice.\n\nThe gate is open in the morning and shut at night. That is all it was ever built to do.
+dilemmas_localised_title_tlr_montfort_great_gate	The Great Gate
+dilemmas_localised_description_tlr_montfort_great_gate	I need an order for the season, my lord. I can hold the gate open, or with my hand out, or with archers on every step. The men will do any of the three, but they would like to know which before the next cart.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_great_gateFIRST	Open the gate
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_great_gateFIRST	Open the gate
+campaign_payload_ui_details_description_tlr_montfort_gate_open	Montfort grows faster, and one more cart train joins the road every two turns. The Empire thinks better of you, and so do the Dwarfs, while Karak Ziflin stands. No toll.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_great_gateSECOND	Take the toll
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_great_gateSECOND	Take the toll
+campaign_payload_ui_details_description_tlr_montfort_gate_toll	50 gold a turn for each cart train on the road. One train fewer every two turns.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_great_gateTHIRD	Put it on a war footing
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_great_gateTHIRD	Put it on a war footing
+campaign_payload_ui_details_description_tlr_montfort_gate_war	The cart trains are safe. Enemies march 15% less far in the region of Montfort, and your troops fight better there. No toll, no growth, the people grumble, and the Empire thinks worse of you. You can reopen after 3 turns.
+dilemmas_localised_title_tlr_montfort_gate_danger	Not one of ours
+dilemmas_localised_description_tlr_montfort_gate_danger	There is an army in the pass, my lord, and it is not one of ours. The carts are still outside and the drivers have started to pray aloud. Do I bring them in and shut the gate, or do I leave it as it is and hope you get there first?
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_dangerFIRST	Put it on a war footing
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_dangerFIRST	Put it on a war footing
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_dangerSECOND	Leave it as it is
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_dangerSECOND	Leave it as it is
+campaign_payload_ui_details_description_tlr_montfort_gate_hold	The order in force does not change. From next turn, up to two cart trains are lost every turn the enemy stays.
+dilemmas_localised_title_tlr_montfort_gate_full	No room on the road
+dilemmas_localised_description_tlr_montfort_gate_full	The road is full from the bridge to the gate. I have a wine cart stuck behind a hay cart, and a wedding that was meant to be yesterday. If you ever thought of putting your hand out, my lord, they are all here.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_fullFIRST	Take the toll
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_fullFIRST	Take the toll
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_fullSECOND	Leave it as it is
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_fullSECOND	Leave it as it is
+campaign_payload_ui_details_description_tlr_montfort_gate_stay	The order in force does not change. The captain will not ask again for 12 turns, unless an enemy comes.
+dilemmas_localised_title_tlr_montfort_gate_thin	Two carts since morning
+dilemmas_localised_description_tlr_montfort_gate_thin	Two carts came today, my lord. One of them was mine: I sent my brother round the hill to give the men something to do. The merchants have found a worse road, and they like it better, because nobody on it asks them for money.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_thinFIRST	Open the gate
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_thinFIRST	Open the gate
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_thinSECOND	Leave it as it is
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_thinSECOND	Leave it as it is
+dilemmas_localised_title_tlr_montfort_gate_clear	Only a mule
+dilemmas_localised_description_tlr_montfort_gate_clear	I sent riders down the pass, my lord, and they met nobody but a mule. The men would like to open the gate. The merchants would like it too, and they have been saying so since the hour we shut it.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_clearFIRST	Open the gate
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_clearFIRST	Open the gate
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_clearSECOND	Take the toll
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_clearSECOND	Take the toll
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_gate_clearTHIRD	Leave it as it is
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_gate_clearTHIRD	Leave it as it is
+dilemmas_localised_title_tlr_montfort_childeric_banner	Childeric wants to ride
+dilemmas_localised_description_tlr_montfort_childeric_banner	I have a hall full of knights, my lord, and nobody has hit them for weeks. It is bad for them, and it is worse for my furniture. Take us with you.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_childeric_bannerFIRST	Call the banner
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_childeric_bannerFIRST	Call the banner
+campaign_payload_ui_details_description_tlr_montfort_childeric_call	Knights join your army for 8 turns. The guards of Poussenc are exhausted while they are away. Win a battle with them and he trusts you more. Lose them all and he trusts you less. Only a loyal House rides to you unasked when the last army comes.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_childeric_bannerSECOND	Stay at home
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_childeric_bannerSECOND	Stay at home
+campaign_payload_ui_details_description_tlr_montfort_childeric_leave	Poussenc keeps its guards. He will not ask again for 8 turns, and next time he brings one more company, up to 4.
+dilemmas_localised_title_tlr_montfort_graeme_banner	Graeme of Petitmonte
+dilemmas_localised_description_tlr_montfort_graeme_banner	If you call, my lord, I will come. Dwarfs built my wall, and there is no better wall in the duchy. But it has never yet killed anybody by itself.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_graeme_bannerFIRST	Call the banner
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_graeme_bannerFIRST	Call the banner
+campaign_payload_ui_details_description_tlr_montfort_graeme_call	Knights join your army for 8 turns. While the dead are in the mountains, Petitmonte is left open. Win a battle with them and he trusts you more. Lose them all and he trusts you less. Only a loyal House rides to you unasked when the last army comes.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_graeme_bannerSECOND	Mind your wall
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_graeme_bannerSECOND	Mind your wall
+campaign_payload_ui_details_description_tlr_montfort_graeme_leave	Petitmonte is safe. He will not ask again for 8 turns, and next time he brings one more company, up to 4.
+dilemmas_localised_title_tlr_montfort_petitmonte_smoke	Smoke over Petitmonte
+dilemmas_localised_description_tlr_montfort_petitmonte_smoke	There is smoke on the road below Petitmonte, my lord, and it is moving. Lord Graeme has heard. He has not said a word, but he has saddled his horse twice and unsaddled it twice.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_petitmonte_smokeFIRST	Send them home
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_petitmonte_smokeFIRST	Send them home
+campaign_payload_ui_details_description_tlr_montfort_petitmonte_send_home	Graeme's banner leaves your army and saves Petitmonte: his loyalty rises by 1. You face Kemmler without his knights.
+cdir_events_dilemma_choice_details_localised_choice_label_tlr_montfort_petitmonte_smokeSECOND	I need them here
+cdir_events_dilemma_choice_details_localised_choice_title_tlr_montfort_petitmonte_smokeSECOND	I need them here
+campaign_payload_ui_details_description_tlr_montfort_petitmonte_keep	Graeme's banner stays. Next turn, Petitmonte burns: his loyalty falls by 2, and Montfort's income falls for 10 turns.
+mission_text_text_tlr_montfort_objective_1	Hold Montfort, Poussenc, Viefin and Vingtiennes.
+missions_localised_title_tlr_montfort_objective_1	Make the duchy whole
+missions_localised_description_tlr_montfort_objective_1	Three towns swore to Montfort. One has Orcs at its gate, and one has Orcs in its beds.
+mission_text_text_tlr_montfort_objective_2	Take the Massif.
+missions_localised_title_tlr_montfort_objective_2	Put out the fires of the Massif
+missions_localised_description_tlr_montfort_objective_2	Every night there are fires in the hills to the south. Nobody has ever come back from them to say how many.
+mission_text_text_tlr_montfort_objective_3	Take or raze Blackstone Post.
+missions_localised_title_tlr_montfort_objective_3	Break the tower of the dead
+missions_localised_description_tlr_montfort_objective_3	Blackstone Post was built to guard the back road through the mountains. Something else keeps watch there now.
+mission_text_text_tlr_montfort_objective_4	Finish the great works at Montfort, and beat the army that comes to stop them.
+campaign_payload_ui_details_description_tlr_montfort_growth	The fortress gains 1 growth point
+effect_bundles_localised_title_tlr_montfort_gate_open	The gate is open
+effect_bundles_localised_description_tlr_montfort_gate_open	One more cart train on the road every two turns.
+effect_bundles_localised_title_tlr_montfort_gate_toll	The toll is taken
+effect_bundles_localised_description_tlr_montfort_gate_toll	50 gold every turn for each cart train. One train fewer every two turns.
+effect_bundles_localised_title_tlr_montfort_gate_war	The gate is on a war footing
+effect_bundles_localised_description_tlr_montfort_gate_war	The cart trains wait inside. Nobody can take them.
+effect_bundles_localised_title_tlr_montfort_petitmonte_burned	Petitmonte has burned
+effect_bundles_localised_description_tlr_montfort_petitmonte_burned	The eastern farms are empty.
+effect_bundles_localised_title_tlr_montfort_road_1	1 cart train on the road
+effect_bundles_localised_description_tlr_montfort_road_1	The toll would bring 50 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_2	2 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_2	The toll would bring 100 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_3	3 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_3	The toll would bring 150 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_4	4 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_4	The toll would bring 200 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_5	5 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_5	The toll would bring 250 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_6	6 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_6	The toll would bring 300 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_7	7 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_7	The toll would bring 350 gold this turn.
+effect_bundles_localised_title_tlr_montfort_road_8	8 cart trains on the road
+effect_bundles_localised_description_tlr_montfort_road_8	The toll would bring 400 gold this turn.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_3	Childeric: wavering, 3 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_3	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_4	Childeric: wavering, 4 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_4	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_5	Childeric: wavering, 5 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_5	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_6	Childeric: loyal, 6 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_6	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_7	Childeric: loyal, 7 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_7	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_8	Childeric: loyal, 8 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_8	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_9	Childeric: sworn, 9 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_9	If you call his banner, up to 4 companies will come.
+effect_bundles_localised_title_tlr_montfort_childeric_loyalty_10	Childeric: sworn, 10 out of 10
+effect_bundles_localised_description_tlr_montfort_childeric_loyalty_10	If you call his banner, up to 4 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_3	Graeme: wavering, 3 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_3	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_4	Graeme: wavering, 4 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_4	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_5	Graeme: wavering, 5 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_5	If you call his banner, up to 2 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_6	Graeme: loyal, 6 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_6	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_7	Graeme: loyal, 7 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_7	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_8	Graeme: loyal, 8 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_8	If you call his banner, up to 3 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_9	Graeme: sworn, 9 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_9	If you call his banner, up to 4 companies will come.
+effect_bundles_localised_title_tlr_montfort_graeme_loyalty_10	Graeme: sworn, 10 out of 10
+effect_bundles_localised_description_tlr_montfort_graeme_loyalty_10	If you call his banner, up to 4 companies will come.

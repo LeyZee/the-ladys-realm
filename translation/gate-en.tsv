@@ -1,0 +1,37 @@
+tlr_gate_title	The Great Gate of Montfort
+tlr_gate_title_short	The Great Gate
+tlr_gate_intro	Give one order to the captain. You can always close the gate.
+tlr_gate_intro_danger	There is an army in the pass, my lord, and it is not one of ours.
+tlr_gate_lost_one	{n} cart train was lost in the pass this turn.
+tlr_gate_lost_many	{n} cart trains were lost in the pass this turn.
+tlr_gate_road_one	{n} cart train on the road
+tlr_gate_road_many	{n} cart trains on the road
+tlr_gate_warning	An enemy army that stays a second turn costs up to 2 cart trains a turn.
+tlr_gate_open_name	Open
+tlr_gate_open_word	The road fills
+tlr_gate_open_effect_carts	Cart trains: +1 every 2 turns, up to {plein}
+tlr_gate_open_effect_growth	Growth: +20 (province)
+tlr_gate_open_effect_reikland	Diplomatic relations: +3 with Reikland
+tlr_gate_open_effect_ziflin	Diplomatic relations: +3 with Karak Ziflin
+tlr_gate_open_effect_no_toll	No toll while the gate is open
+tlr_gate_toll_name	Toll
+tlr_gate_toll_word	The road pays
+tlr_gate_toll_effect_income	Income: +{or} per turn, 50 for each cart train
+tlr_gate_toll_effect_carts	Cart trains: -1 every 2 turns, down to 1
+tlr_gate_toll_effect_carts_later	Cart trains: -1 every 2 turns, from turn {n}
+tlr_gate_toll_effect_no_growth	No growth bonus
+tlr_gate_war_name	War Footing
+tlr_gate_war_word	The road is safe
+tlr_gate_war_effect_carts	Cart trains are safe from enemy armies
+tlr_gate_war_effect_movement	Campaign movement range: -15% for enemy armies in this region
+tlr_gate_war_effect_defence	Melee defence: +6 for your armies in this region
+tlr_gate_war_effect_control	Control: -3 (province)
+tlr_gate_war_effect_reikland	Diplomatic relations: -2 with Reikland
+tlr_gate_war_effect_nothing	No toll, no growth bonus
+tlr_gate_in_force	In force
+tlr_gate_holds	Holds for at least {n} turns
+tlr_gate_next_order	Another order is possible from turn {n}
+tlr_gate_order_now	You can give another order this turn
+tlr_gate_button	Give the Order
+tlr_gate_button_wait_one	New order in {n} turn
+tlr_gate_button_wait_many	New order in {n} turns

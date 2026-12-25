@@ -1,0 +1,57 @@
+province,dukedom_or_land,capital,towns,resource,bonus
+Coast of Lyonesse,Lyonesse,Lyonesse,"Lyonesse, Barfleur, D'Ason, Merton",Salt,Cheaper fleets
+Southern Lyonesse,Lyonesse,Sigmarsheim,"Sigmarsheim, Ora Lamae",Lake fish,Sees ambushes near lakes
+Coast of L'Anguille,L'Anguille,L'Anguille,"L'Anguille, Erguy, Serrac",Whale oil,"Sees the northern sea, ports +25%"
+Fields of Grasgar,L'Anguille,Grasgar Castle,"Grasgar Castle, Bouvinel, Étapelle",Grain,Signal towers watch Arden
+Vale of the Sannez,Couronne,Couronne,"Couronne, Château de Brilloinne",Horses,Knights recruited faster
+Marches of Couronne,Couronne,Château Blois,"Château Blois, Tancred Castle, Chantillon, Alembençon",Warhorses,Warned before the dead walk
+Northern Shore,Couronne,Château Mont Villaunes,"Château Mont Villaunes, Hendaye",Sea ivory,Landing Norse lose men
+Heart of Arden,Artois,Castle Artois,"Castle Artois, Uesin, Noirétang",Timber,No ambush in Arden
+Eaves of Arden,Artois,Larret,"Larret, Brandywyne, Vézelac",Furs,Better bowmen
+The Cursed Marsh,Mousillon,Mousillon,"Mousillon, Rachard, Martel",Peat,Living invaders wither
+Vale of the Grismerie,Mousillon,Yremy,"Yremy, Grenouille Gate, Tour d'Alsace",River toll,The river pays you
+Gisoreux Gap,Gisoreux,Gisoreux,"Gisoreux, Castle Desfleuve, Beauvoisel, Fort Bergbres",Grain barges,Faster on the river
+Vale of Oisillon,Gisoreux,Oisillon,"Oisillon, Compeigne, Harran, Malegarde",Timber,Beastmen seen from afar
+Axe Bite Pass,Montfort,Montfort,"Montfort, Vingtienne",Iron,Pass toll
+Foothills of Montfort,Montfort,Poussenc,"Poussenc, Tharravil, Grung Zint, Christofains",Gold,"Gold every turn, and envy"
+Plains of Bastonne,Bastonne,Bastonne,"Bastonne, Soude, Wainfleet, Castle Sangasse",Wheat,Questing knights come
+Northern Châlons,Bastonne,The Humble Chapel,"The Humble Chapel, Bergerac, Sinelle",Timber,The herd loses its paths
+Grey Lady Pass,Parravon,Parravon,"Parravon, Grunere, Sanglac Castle",Pegasus eyries,More pegasus knights
+Vale of Montlac,Parravon,Montlac,"Montlac, Busreq",Forest herbs,Foragers keep to the edge: crossing the forest border angers no one
+Vale of Quenelles,Quenelles,Quenelles,"Quenelles, Cixous, Perraches, Dinan",Wool,Forest peace
+County of Cuileux,Quenelles,Brusse,"Brusse, Laguiller, Cuileux, Castle Brenache",River trade,The lost county can return
+Heart of Aquitaine,Aquitaine,Aquitaine,"Aquitaine, Château d'Épée, Derrevin Libre",Wheat,Cheaper men-at-arms
+Western Counties,Aquitaine,Fluvia,"Fluvia, Château du Maisne, Desroches",Orchards,No feuds in the duchy
+The Lost Fief,Aquitaine,Gien,"Gien, Crac de Sang",Old vines,The Red Duke has no throne
+Coast of Bordeleaux,Bordeleaux,Bordeleaux,"Bordeleaux, Turris Vigilans, Saint-Émeril, Raisol",Wine,The best wine trade of the realm
+Mouth of the Brienne,Brionne,Brionne,"Brionne, Castle Gransette, Château Frontière",Glass,Songs keep vassals loyal
+Upper Brienne,Brionne,Muret,"Muret, Azincelle",River toll,Knights Errant start with experience
+Vale of the Songez,Carcassonne,Carcassonne,"Carcassonne, Saint-Jacques, Château Kharmourt",Sheep,Veterans of the border
+The Silver Shore,Carcassonne,Sibourne,"Sibourne, Ferignac, Aix Fronnard, Chamburg",Salted fish,River and sea trade
+Cliffs of Argelaise,Carcassonne,Castille d'Argent,"Castille d'Argent, Argelaise",Silver,Trade with Estalia
+Gate of the Irrana,Carcassonne,Dragon Falls,"Dragon Falls, Château Lovarre",Marble,Trade with Tilea
+Marches of Glanborielle,Carcassonne,Summersfall Fort,"Summersfall Fort, Gaudaron Keep, Breganalle, Salignac-la-Rouge",Barrows,The lost duchy can return
+Massif Orcal,,Gragabad's Hold,"Gragabad's Hold, Viefin, Orquemont, Chambourt",,
+Northern Grey Mountains,,Blackstone Post,"Blackstone Post, Karak Ziflin",,
+Karak Azgaraz,,Karak Azgaraz,Karak Azgaraz,,
+Southern Grey Mountains,,Gristle Valley,Gristle Valley,,
+Gates of the Reikland,,Helmgart,"Helmgart, Ubersreik",,
+The Vaults,,Karak Kaferkammaz,"Karak Kaferkammaz, Karak Bhufdar, Karak Eksfilaz, Krinal",,
+Tor Martel,,Tor Martel,Tor Martel,,
+The Silent Isle,,The Silent Isle,The Silent Isle,,
+Tor Soleil,,Tor Soleil,Tor Soleil,,
+Tor Bidouze,,Tor Bidouze,Tor Bidouze,,
+Anmyr,,Halls of Anaereth,"Halls of Anaereth, Tal Rond, Glade of Eternal Moonlight",,
+Fyr Darric,,Feast Halls of the Wardancers,"Feast Halls of the Wardancers, Threllock",,
+Argwylon,,Waterfall Palace,"Waterfall Palace, Tal Esth",,
+Wydrioth,,Crag Halls of Findol,"Crag Halls of Findol, Tal Jul-Finel",,
+Torgovann,,Vaul's Anvil,"Vaul's Anvil, The Cromlech of Cadai, Glade of Eternal Midnight",,
+Talsyn,,The Oak of Ages,"The Oak of Ages, King's Glade, Tal Eth Ayr",,
+Cavaroc,,Halls of Equos,"Halls of Equos, Tal Amere",,
+Cythral,,Tyr Vanna,Tyr Vanna,,
+Reflection of Anmyr,,Reflection of Halls of Anaereth,"Reflection of Halls of Anaereth, Reflection of Tal Rond, Reflection of Glade of Eternal Moonlight, Reflection of Feast Halls of the Wardancers",,
+Reflection of Argwylon,,Reflection of Waterfall Palace,"Reflection of Waterfall Palace, Reflection of Tal Esth, Reflection of Threllock",,
+Reflection of Wydrioth,,Reflection of Crag Halls of Findol,"Reflection of Crag Halls of Findol, Reflection of Tal Jul-Finel",,
+Reflection of Torgovann,,Reflection of Vaul's Anvil,"Reflection of Vaul's Anvil, Reflection of The Cromlech of Cadai, Reflection of Glade of Eternal Midnight",,
+Reflection of Talsyn,,Reflection of The Oak of Ages,"Reflection of The Oak of Ages, Reflection of King's Glade, Reflection of Tal Eth Ayr",,
+Reflection of Cavaroc,,Reflection of Halls of Equos,"Reflection of Halls of Equos, Reflection of Tal Amere, Reflection of Tyr Vanna",,

@@ -1,0 +1,37 @@
+tlr_gate_title	La Grande Porte de Montfort	The Great Gate of Montfort
+tlr_gate_title_short	La Grande Porte	The Great Gate
+tlr_gate_intro	Donnez un ordre au capitaine. Vous pouvez toujours fermer la porte.	Give one order to the captain. You can always close the gate.
+tlr_gate_intro_danger	Il y a une armée dans le défilé, Monseigneur, et ce n'est pas une des nôtres.	There is an army in the pass, my lord, and it is not one of ours.
+tlr_gate_lost_one	{n} convoi a été perdu dans le défilé ce tour-ci.	{n} cart train was lost in the pass this turn.
+tlr_gate_lost_many	{n} convois ont été perdus dans le défilé ce tour-ci.	{n} cart trains were lost in the pass this turn.
+tlr_gate_road_one	{n} convoi sur la route	{n} cart train on the road
+tlr_gate_road_many	{n} convois sur la route	{n} cart trains on the road
+tlr_gate_warning	Une armée ennemie qui reste un deuxième tour coûte jusqu'à 2 convois par tour.	An enemy army that stays a second turn costs up to 2 cart trains a turn.
+tlr_gate_open_name	Ouverte	Open
+tlr_gate_open_word	La route se remplit	The road fills
+tlr_gate_open_effect_carts	Convois : +1 tous les 2 tours, jusqu'à {plein}	Cart trains: +1 every 2 turns, up to {plein}
+tlr_gate_open_effect_growth	Croissance : +20 (province)	Growth: +20 (province)
+tlr_gate_open_effect_reikland	Relations diplomatiques : +3 avec le Reikland	Diplomatic relations: +3 with Reikland
+tlr_gate_open_effect_ziflin	Relations diplomatiques : +3 avec Karak Ziflin	Diplomatic relations: +3 with Karak Ziflin
+tlr_gate_open_effect_no_toll	Pas de péage tant que la porte est ouverte	No toll while the gate is open
+tlr_gate_toll_name	Péage	Toll
+tlr_gate_toll_word	La route paie	The road pays
+tlr_gate_toll_effect_income	Revenu : +{or} par tour, 50 pour chaque convoi	Income: +{or} per turn, 50 for each cart train
+tlr_gate_toll_effect_carts	Convois : -1 tous les 2 tours, jusqu'à 1	Cart trains: -1 every 2 turns, down to 1
+tlr_gate_toll_effect_carts_later	Convois : -1 tous les 2 tours, à partir du tour {n}	Cart trains: -1 every 2 turns, from turn {n}
+tlr_gate_toll_effect_no_growth	Pas de bonus de croissance	No growth bonus
+tlr_gate_war_name	Pied de guerre	War Footing
+tlr_gate_war_word	La route est sûre	The road is safe
+tlr_gate_war_effect_carts	Les convois sont à l'abri des armées ennemies	Cart trains are safe from enemy armies
+tlr_gate_war_effect_movement	Déplacement : -15% pour les armées ennemies dans cette région	Campaign movement range: -15% for enemy armies in this region
+tlr_gate_war_effect_defence	Défense en mêlée : +6 pour vos armées dans cette région	Melee defence: +6 for your armies in this region
+tlr_gate_war_effect_control	Contrôle : -3 (province)	Control: -3 (province)
+tlr_gate_war_effect_reikland	Relations diplomatiques : -2 avec le Reikland	Diplomatic relations: -2 with Reikland
+tlr_gate_war_effect_nothing	Ni péage, ni bonus de croissance	No toll, no growth bonus
+tlr_gate_in_force	En vigueur	In force
+tlr_gate_holds	Tient au moins {n} tours	Holds for at least {n} turns
+tlr_gate_next_order	Un autre ordre sera possible à partir du tour {n}	Another order is possible from turn {n}
+tlr_gate_order_now	Vous pouvez donner un autre ordre ce tour-ci	You can give another order this turn
+tlr_gate_button	Donner l'ordre	Give the Order
+tlr_gate_button_wait_one	Nouvel ordre dans {n} tour	New order in {n} turn
+tlr_gate_button_wait_many	Nouvel ordre dans {n} tours	New order in {n} turns
