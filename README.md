@@ -15,7 +15,7 @@ its dark mirror. Dense, grimdark, faithful to the lore, and built for strategy.*
 > [!WARNING]
 > **Spoilers.** The files tell who is at war, and the events around Montfort. To keep the surprise, leave the folders closed. The best hidden places are not here: they are for you to find in the game.
 
-**Want to follow or help?** [Come to the Discord][discord]. You will also see our **reskin of the Bretonnian units** take shape there.
+**Want to follow the project, or take part?** Visit [bretonia.dev](https://bretonia.dev/), and [come to the Discord][discord]. You will also see our **reskin of the Bretonnian units** take shape there.
 
 <table align="center">
 <tr>
@@ -187,4 +187,4 @@ before you reuse a part of it in your own mod.
 This is an unofficial, non-commercial fan project. It is not affiliated with or endorsed by Games Workshop or Creative Assembly. Warhammer is a
 trademark of Games Workshop, and Total War is a trademark of Creative Assembly.
 
-[discord]: https://discord.gg/hPtRa49T3
+[discord]: https://discord.gg/kYgjq3YFPV
