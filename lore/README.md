@@ -1,6 +1,6 @@
 # The catalogue of places
 
-[`places.csv`](places.csv) holds 715 places, from Norsca to Khemri. Not all of them will be on the first map. **The places to discover in the game are not in the list.**
+[`places.csv`](places.csv) holds 719 places, from Norsca to Khemri. Not all of them will be on the first map. **The places to discover in the game are not in the list.**
 
 | Column | Meaning |
 |---|---|

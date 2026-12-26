@@ -81,7 +81,7 @@ How we think about the land, the dukes and the difficulty: [`docs/design.md`](do
 
 **It is ready outside the game**
 - **The whole land**, sculpted, and now refined one dukedom at a time.
-- **The lore**: 715 places in the catalogue. Each one says where it comes from, or that we invented it. A few references are still missing.
+- **The lore**: 719 places in the catalogue. Each one says where it comes from, or that we invented it. A few references are still missing.
 - **The first turn**: 152 towns with those of the Dreaming Wood, their provinces, their owners and the vassal houses.
 
 **It is still to be proven**
@@ -130,7 +130,7 @@ You do not need to code, and you do not need to know the whole project. Pick one
 | Folder | What you find there |
 |---|---|
 | [`docs/`](docs) | [The design](docs/design.md), [how a campaign map is made](docs/making-a-map.md), [coordinates](docs/coordinates.md) |
-| [`lore/`](lore) | The catalogue of 715 places, with their sources |
+| [`lore/`](lore) | The catalogue of 719 places, with their sources |
 | [`campaign/`](campaign) | The first turn: towns, provinces, factions, vassal houses, and the regions hex by hex |
 | [`scripts/`](scripts) | Our Lua scripts for the campaign |
 | [`translation/`](translation) | Texts and names, in English and in French |
