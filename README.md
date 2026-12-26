@@ -124,6 +124,10 @@ You do not need to code, and you do not need to know the whole project. Pick one
 **[Open an issue](https://github.com/LeyZee/the-ladys-realm/issues)** with one subject. English or French, both are welcome. For a larger change, read
 [`CONTRIBUTING.md`](CONTRIBUTING.md) first: it is one page.
 
+**Learning to mod?** [The guides on bretonia.dev](https://bretonia.dev/guides/) take one question at a time, from a first mod to a campaign map.
+
+**Something of your own in mind?** I also make websites, tools, maps and mods. [Here is how to work with me](https://bretonia.dev/work-with-me/).
+
 <a id="what-is-in-the-repository"></a>
 <h2><img src="images/title-repository.svg" alt="What is in the repository" width="100%"></h2>
 
